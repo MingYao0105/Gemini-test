@@ -1,0 +1,472 @@
+ETABS 柱節點連接暨強柱弱梁比報告 (鋼結構)
+==================================================
+查詢樓層: 4F
+單位: tonf, cm, m
+==================================================
+
+--- 點位 (Joint Unique Name): 115 ---
+  1. X向梁 (X-Direction Beams):
+     - Unique Name: 1608, Section: BH800x400x16x32SM570
+
+  2. Y向梁 (Y-Direction Beams):
+     - Unique Name: 1076, Section: BH800x400x16x32SM570
+
+  3. 柱 (Columns):
+     - Unique Name: 110 (上層 (Upper)), Section: CF120x120x5.5C70
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 111 (下層 (Lower)), Section: CF120x120x5.5C70
+       - 最大設計壓力 (Pu): 0.00 tonf
+
+  4. 強柱弱梁比 (Strong-Column Weak-Beam Ratio):
+     - X向 ΣMc/ΣMb: 0.00
+     - Y向 ΣMc/ΣMb: 0.00
+
+--------------------------------------------------
+
+--- 點位 (Joint Unique Name): 144 ---
+  1. X向梁 (X-Direction Beams):
+     - Unique Name: 1356, Section: BH800x400x16x32SM570
+     - Unique Name: 1384, Section: BH800x400x16x32SM570
+
+  2. Y向梁 (Y-Direction Beams):
+     - Unique Name: 1104, Section: BH800x400x16x32SM570
+
+  3. 柱 (Columns):
+     - Unique Name: 138 (上層 (Upper)), Section: CF100x120x5.5C56
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 139 (下層 (Lower)), Section: CF100x120x5.5C56
+       - 最大設計壓力 (Pu): 0.00 tonf
+
+  4. 強柱弱梁比 (Strong-Column Weak-Beam Ratio):
+     - X向 ΣMc/ΣMb: 0.00
+     - Y向 ΣMc/ΣMb: 0.00
+
+--------------------------------------------------
+
+--- 點位 (Joint Unique Name): 173 ---
+  1. X向梁 (X-Direction Beams):
+     - Unique Name: 1440, Section: BH800x400x16x32SM570
+     - Unique Name: 1468, Section: BH800x400x16x32SM570
+
+  2. Y向梁 (Y-Direction Beams):
+     - Unique Name: 1104, Section: BH800x400x16x32SM570
+     - Unique Name: 1132, Section: BH800x400x16x32SM570
+
+  3. 柱 (Columns):
+     - Unique Name: 166 (上層 (Upper)), Section: CF120x120x5.5C70
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 167 (下層 (Lower)), Section: CF120x120x5.5C70
+       - 最大設計壓力 (Pu): 0.00 tonf
+
+  4. 強柱弱梁比 (Strong-Column Weak-Beam Ratio):
+     - X向 ΣMc/ΣMb: 0.00
+     - Y向 ΣMc/ΣMb: 0.00
+
+--------------------------------------------------
+
+--- 點位 (Joint Unique Name): 1763 ---
+  1. X向梁 (X-Direction Beams):
+     - (無)
+
+  2. Y向梁 (Y-Direction Beams):
+     - (無)
+
+  3. 柱 (Columns):
+     - Unique Name: 917 (下層 (Lower)), Section: BH900x900x32x45SM570
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 918 (上層 (Upper)), Section: BH900x900x32x45SM570
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 919 (上層 (Upper)), Section: BH900x900x32x45SM570
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 920 (下層 (Lower)), Section: BH900x900x32x45SM570
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 2568 (上層 (Upper)), Section: BH550x550x22x40SM570
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 2570 (下層 (Lower)), Section: BH550x550x22x40SM570
+       - 最大設計壓力 (Pu): 0.00 tonf
+
+  4. 強柱弱梁比 (Strong-Column Weak-Beam Ratio):
+     - X向 ΣMc/ΣMb: N/A
+     - Y向 ΣMc/ΣMb: N/A
+
+--------------------------------------------------
+
+--- 點位 (Joint Unique Name): 1767 ---
+  1. X向梁 (X-Direction Beams):
+     - (無)
+
+  2. Y向梁 (Y-Direction Beams):
+     - (無)
+
+  3. 柱 (Columns):
+     - Unique Name: 957 (下層 (Lower)), Section: BH900x900x32x45SM570
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 958 (上層 (Upper)), Section: BH900x900x32x45SM570
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 959 (上層 (Upper)), Section: BH900x900x32x45SM570
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 960 (下層 (Lower)), Section: BH900x900x32x45SM570
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 2567 (上層 (Upper)), Section: BH550x550x22x40SM570
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 2569 (下層 (Lower)), Section: BH550x550x22x40SM570
+       - 最大設計壓力 (Pu): 0.00 tonf
+
+  4. 強柱弱梁比 (Strong-Column Weak-Beam Ratio):
+     - X向 ΣMc/ΣMb: N/A
+     - Y向 ΣMc/ΣMb: N/A
+
+--------------------------------------------------
+
+--- 點位 (Joint Unique Name): 1777 ---
+  1. X向梁 (X-Direction Beams):
+     - (無)
+
+  2. Y向梁 (Y-Direction Beams):
+     - (無)
+
+  3. 柱 (Columns):
+     - Unique Name: 549 (下層 (Lower)), Section: BH900x900x32x45SM570
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 602 (上層 (Upper)), Section: BH900x900x32x45SM570
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 1725 (上層 (Upper)), Section: BH900x900x32x45SM570
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 1726 (下層 (Lower)), Section: BH900x900x32x45SM570
+       - 最大設計壓力 (Pu): 0.00 tonf
+
+  4. 強柱弱梁比 (Strong-Column Weak-Beam Ratio):
+     - X向 ΣMc/ΣMb: N/A
+     - Y向 ΣMc/ΣMb: N/A
+
+--------------------------------------------------
+
+--- 點位 (Joint Unique Name): 1794 ---
+  1. X向梁 (X-Direction Beams):
+     - (無)
+
+  2. Y向梁 (Y-Direction Beams):
+     - (無)
+
+  3. 柱 (Columns):
+     - Unique Name: 1868 (上層 (Upper)), Section: BH900x900x32x45SM570
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 2377 (下層 (Lower)), Section: BH900x900x32x45SM570
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 2414 (上層 (Upper)), Section: BH900x900x32x45SM570
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 2415 (下層 (Lower)), Section: BH900x900x32x45SM570
+       - 最大設計壓力 (Pu): 0.00 tonf
+
+  4. 強柱弱梁比 (Strong-Column Weak-Beam Ratio):
+     - X向 ΣMc/ΣMb: N/A
+     - Y向 ΣMc/ΣMb: N/A
+
+--------------------------------------------------
+
+--- 點位 (Joint Unique Name): 1864 ---
+  1. X向梁 (X-Direction Beams):
+     - (無)
+
+  2. Y向梁 (Y-Direction Beams):
+     - (無)
+
+  3. 柱 (Columns):
+     - Unique Name: 2460 (下層 (Lower)), Section: BH900x900x32x45SM570
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 2461 (上層 (Upper)), Section: BH900x900x32x45SM570
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 2474 (上層 (Upper)), Section: BH900x900x32x45SM570
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 2475 (下層 (Lower)), Section: BH900x900x32x45SM570
+       - 最大設計壓力 (Pu): 0.00 tonf
+
+  4. 強柱弱梁比 (Strong-Column Weak-Beam Ratio):
+     - X向 ΣMc/ΣMb: N/A
+     - Y向 ΣMc/ΣMb: N/A
+
+--------------------------------------------------
+
+--- 點位 (Joint Unique Name): 1871 ---
+  1. X向梁 (X-Direction Beams):
+     - (無)
+
+  2. Y向梁 (Y-Direction Beams):
+     - (無)
+
+  3. 柱 (Columns):
+     - Unique Name: 2484 (上層 (Upper)), Section: BH900x900x32x45SM570
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 2485 (下層 (Lower)), Section: BH900x900x32x45SM570
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 2494 (上層 (Upper)), Section: BH900x900x32x45SM570
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 2495 (下層 (Lower)), Section: BH900x900x32x45SM570
+       - 最大設計壓力 (Pu): 0.00 tonf
+
+  4. 強柱弱梁比 (Strong-Column Weak-Beam Ratio):
+     - X向 ΣMc/ΣMb: N/A
+     - Y向 ΣMc/ΣMb: N/A
+
+--------------------------------------------------
+
+--- 點位 (Joint Unique Name): 202 ---
+  1. X向梁 (X-Direction Beams):
+     - Unique Name: 1524, Section: BH800x400x16x32SM570
+     - Unique Name: 1552, Section: BH800x400x16x32SM570
+
+  2. Y向梁 (Y-Direction Beams):
+     - Unique Name: 1132, Section: BH800x400x16x32SM570
+     - Unique Name: 1160, Section: BH800x400x16x32SM570
+
+  3. 柱 (Columns):
+     - Unique Name: 194 (上層 (Upper)), Section: CF120x120x5.5C70
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 195 (下層 (Lower)), Section: CF120x120x5.5C70
+       - 最大設計壓力 (Pu): 0.00 tonf
+
+  4. 強柱弱梁比 (Strong-Column Weak-Beam Ratio):
+     - X向 ΣMc/ΣMb: 0.00
+     - Y向 ΣMc/ΣMb: 0.00
+
+--------------------------------------------------
+
+--- 點位 (Joint Unique Name): 231 ---
+  1. X向梁 (X-Direction Beams):
+     - Unique Name: 1608, Section: BH800x400x16x32SM570
+     - Unique Name: 1636, Section: BH800x400x16x32SM570
+
+  2. Y向梁 (Y-Direction Beams):
+     - Unique Name: 1160, Section: BH800x400x16x32SM570
+
+  3. 柱 (Columns):
+     - Unique Name: 222 (上層 (Upper)), Section: CF100x120x5.5C56
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 223 (下層 (Lower)), Section: CF100x120x5.5C56
+       - 最大設計壓力 (Pu): 0.00 tonf
+
+  4. 強柱弱梁比 (Strong-Column Weak-Beam Ratio):
+     - X向 ΣMc/ΣMb: 0.00
+     - Y向 ΣMc/ΣMb: 0.00
+
+--------------------------------------------------
+
+--- 點位 (Joint Unique Name): 260 ---
+  1. X向梁 (X-Direction Beams):
+     - Unique Name: 1384, Section: BH800x400x16x32SM570
+     - Unique Name: 1412, Section: BH800x400x16x32SM570
+
+  2. Y向梁 (Y-Direction Beams):
+     - Unique Name: 1188, Section: BH800x400x16x32SM570
+
+  3. 柱 (Columns):
+     - Unique Name: 250 (上層 (Upper)), Section: CF100x120x5.5C56
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 251 (下層 (Lower)), Section: CF100x120x5.5C56
+       - 最大設計壓力 (Pu): 0.00 tonf
+
+  4. 強柱弱梁比 (Strong-Column Weak-Beam Ratio):
+     - X向 ΣMc/ΣMb: 0.00
+     - Y向 ΣMc/ΣMb: 0.00
+
+--------------------------------------------------
+
+--- 點位 (Joint Unique Name): 28 ---
+  1. X向梁 (X-Direction Beams):
+     - Unique Name: 1356, Section: BH800x400x16x32SM570
+
+  2. Y向梁 (Y-Direction Beams):
+     - Unique Name: 1020, Section: BH800x400x16x32SM570
+
+  3. 柱 (Columns):
+     - Unique Name: 26 (上層 (Upper)), Section: CF120x120x5.5C70
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 27 (下層 (Lower)), Section: CF120x120x5.5C70
+       - 最大設計壓力 (Pu): 0.00 tonf
+
+  4. 強柱弱梁比 (Strong-Column Weak-Beam Ratio):
+     - X向 ΣMc/ΣMb: 0.00
+     - Y向 ΣMc/ΣMb: 0.00
+
+--------------------------------------------------
+
+--- 點位 (Joint Unique Name): 289 ---
+  1. X向梁 (X-Direction Beams):
+     - Unique Name: 1468, Section: BH800x400x16x32SM570
+     - Unique Name: 1496, Section: BH800x400x16x32SM570
+
+  2. Y向梁 (Y-Direction Beams):
+     - Unique Name: 1188, Section: BH800x400x16x32SM570
+     - Unique Name: 1216, Section: BH800x400x16x32SM570
+
+  3. 柱 (Columns):
+     - Unique Name: 278 (上層 (Upper)), Section: CF120x120x5.5C70
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 279 (下層 (Lower)), Section: CF120x120x5.5C70
+       - 最大設計壓力 (Pu): 0.00 tonf
+
+  4. 強柱弱梁比 (Strong-Column Weak-Beam Ratio):
+     - X向 ΣMc/ΣMb: 0.00
+     - Y向 ΣMc/ΣMb: 0.00
+
+--------------------------------------------------
+
+--- 點位 (Joint Unique Name): 318 ---
+  1. X向梁 (X-Direction Beams):
+     - Unique Name: 1552, Section: BH800x400x16x32SM570
+     - Unique Name: 1580, Section: BH800x400x16x32SM570
+
+  2. Y向梁 (Y-Direction Beams):
+     - Unique Name: 1216, Section: BH800x400x16x32SM570
+     - Unique Name: 1244, Section: BH800x400x16x32SM570
+
+  3. 柱 (Columns):
+     - Unique Name: 306 (上層 (Upper)), Section: CF120x120x5.5C70
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 307 (下層 (Lower)), Section: CF120x120x5.5C70
+       - 最大設計壓力 (Pu): 0.00 tonf
+
+  4. 強柱弱梁比 (Strong-Column Weak-Beam Ratio):
+     - X向 ΣMc/ΣMb: 0.00
+     - Y向 ΣMc/ΣMb: 0.00
+
+--------------------------------------------------
+
+--- 點位 (Joint Unique Name): 347 ---
+  1. X向梁 (X-Direction Beams):
+     - Unique Name: 1636, Section: BH800x400x16x32SM570
+     - Unique Name: 1664, Section: BH800x400x16x32SM570
+
+  2. Y向梁 (Y-Direction Beams):
+     - Unique Name: 1244, Section: BH800x400x16x32SM570
+
+  3. 柱 (Columns):
+     - Unique Name: 334 (上層 (Upper)), Section: CF100x120x5.5C56
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 335 (下層 (Lower)), Section: CF100x120x5.5C56
+       - 最大設計壓力 (Pu): 0.00 tonf
+
+  4. 強柱弱梁比 (Strong-Column Weak-Beam Ratio):
+     - X向 ΣMc/ΣMb: 0.00
+     - Y向 ΣMc/ΣMb: 0.00
+
+--------------------------------------------------
+
+--- 點位 (Joint Unique Name): 376 ---
+  1. X向梁 (X-Direction Beams):
+     - Unique Name: 1412, Section: BH800x400x16x32SM570
+
+  2. Y向梁 (Y-Direction Beams):
+     - Unique Name: 1272, Section: BH800x400x16x32SM570
+
+  3. 柱 (Columns):
+     - Unique Name: 362 (上層 (Upper)), Section: CF120x120x5.5C70
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 363 (下層 (Lower)), Section: CF120x120x5.5C70
+       - 最大設計壓力 (Pu): 0.00 tonf
+
+  4. 強柱弱梁比 (Strong-Column Weak-Beam Ratio):
+     - X向 ΣMc/ΣMb: 0.00
+     - Y向 ΣMc/ΣMb: 0.00
+
+--------------------------------------------------
+
+--- 點位 (Joint Unique Name): 405 ---
+  1. X向梁 (X-Direction Beams):
+     - Unique Name: 1496, Section: BH800x400x16x32SM570
+
+  2. Y向梁 (Y-Direction Beams):
+     - Unique Name: 1272, Section: BH800x400x16x32SM570
+     - Unique Name: 1300, Section: BH800x400x16x32SM570
+
+  3. 柱 (Columns):
+     - Unique Name: 390 (上層 (Upper)), Section: CF120x120x5.5C70
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 391 (下層 (Lower)), Section: CF120x120x5.5C70
+       - 最大設計壓力 (Pu): 0.00 tonf
+
+  4. 強柱弱梁比 (Strong-Column Weak-Beam Ratio):
+     - X向 ΣMc/ΣMb: 0.00
+     - Y向 ΣMc/ΣMb: 0.00
+
+--------------------------------------------------
+
+--- 點位 (Joint Unique Name): 434 ---
+  1. X向梁 (X-Direction Beams):
+     - Unique Name: 1580, Section: BH800x400x16x32SM570
+
+  2. Y向梁 (Y-Direction Beams):
+     - Unique Name: 1300, Section: BH800x400x16x32SM570
+     - Unique Name: 1328, Section: BH800x400x16x32SM570
+
+  3. 柱 (Columns):
+     - Unique Name: 418 (上層 (Upper)), Section: CF120x120x5.5C70
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 419 (下層 (Lower)), Section: CF120x120x5.5C70
+       - 最大設計壓力 (Pu): 0.00 tonf
+
+  4. 強柱弱梁比 (Strong-Column Weak-Beam Ratio):
+     - X向 ΣMc/ΣMb: 0.00
+     - Y向 ΣMc/ΣMb: 0.00
+
+--------------------------------------------------
+
+--- 點位 (Joint Unique Name): 463 ---
+  1. X向梁 (X-Direction Beams):
+     - Unique Name: 1664, Section: BH800x400x16x32SM570
+
+  2. Y向梁 (Y-Direction Beams):
+     - Unique Name: 1328, Section: BH800x400x16x32SM570
+
+  3. 柱 (Columns):
+     - Unique Name: 446 (上層 (Upper)), Section: CF120x120x5.5C70
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 447 (下層 (Lower)), Section: CF120x120x5.5C70
+       - 最大設計壓力 (Pu): 0.00 tonf
+
+  4. 強柱弱梁比 (Strong-Column Weak-Beam Ratio):
+     - X向 ΣMc/ΣMb: 0.00
+     - Y向 ΣMc/ΣMb: 0.00
+
+--------------------------------------------------
+
+--- 點位 (Joint Unique Name): 57 ---
+  1. X向梁 (X-Direction Beams):
+     - Unique Name: 1440, Section: BH800x400x16x32SM570
+
+  2. Y向梁 (Y-Direction Beams):
+     - Unique Name: 1020, Section: BH800x400x16x32SM570
+     - Unique Name: 1048, Section: BH800x400x16x32SM570
+
+  3. 柱 (Columns):
+     - Unique Name: 54 (上層 (Upper)), Section: CF120x120x5.5C70
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 55 (下層 (Lower)), Section: CF120x120x5.5C70
+       - 最大設計壓力 (Pu): 0.00 tonf
+
+  4. 強柱弱梁比 (Strong-Column Weak-Beam Ratio):
+     - X向 ΣMc/ΣMb: 0.00
+     - Y向 ΣMc/ΣMb: 0.00
+
+--------------------------------------------------
+
+--- 點位 (Joint Unique Name): 86 ---
+  1. X向梁 (X-Direction Beams):
+     - Unique Name: 1524, Section: BH800x400x16x32SM570
+
+  2. Y向梁 (Y-Direction Beams):
+     - Unique Name: 1048, Section: BH800x400x16x32SM570
+     - Unique Name: 1076, Section: BH800x400x16x32SM570
+
+  3. 柱 (Columns):
+     - Unique Name: 82 (上層 (Upper)), Section: CF120x120x5.5C70
+       - 最大設計壓力 (Pu): 0.00 tonf
+     - Unique Name: 83 (下層 (Lower)), Section: CF120x120x5.5C70
+       - 最大設計壓力 (Pu): 0.00 tonf
+
+  4. 強柱弱梁比 (Strong-Column Weak-Beam Ratio):
+     - X向 ΣMc/ΣMb: 0.00
+     - Y向 ΣMc/ΣMb: 0.00
+
+--------------------------------------------------
+

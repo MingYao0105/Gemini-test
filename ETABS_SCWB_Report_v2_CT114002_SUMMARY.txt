@@ -1,0 +1,71 @@
+強柱弱梁比 (SCWB) < 1.25 總結報告
+==================================================
+
+
+--- 樓層: 2F ---
+  - 點位: 1          | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 1          | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 117        | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 117        | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 146        | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 146        | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 175        | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 175        | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 204        | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 204        | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 233        | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 233        | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 262        | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 262        | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 291        | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 291        | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 30         | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 30         | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 320        | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 320        | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 349        | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 349        | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 378        | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 378        | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 407        | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 407        | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 436        | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 436        | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 59         | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 59         | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 88         | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 88         | 方向: Y  | SCWB Ratio: 0.00
+
+--- 樓層: 3F ---
+  - 點位: 116        | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 116        | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 145        | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 145        | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 174        | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 174        | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 203        | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 203        | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 232        | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 232        | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 261        | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 261        | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 29         | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 29         | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 290        | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 290        | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 319        | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 319        | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 348        | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 348        | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 377        | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 377        | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 406        | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 406        | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 435        | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 435        | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 464        | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 464        | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 58         | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 58         | 方向: Y  | SCWB Ratio: 0.00
+  - 點位: 87         | 方向: X  | SCWB Ratio: 0.00
+  - 點位: 87         | 方向: Y  | SCWB Ratio: 0.00
